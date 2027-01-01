@@ -1,0 +1,79 @@
+{
+  "scoring_fixtures": [
+    {
+      "name": "ALPHA",
+      "quality": 95.0,
+      "growth": 85.0,
+      "health": 90.0,
+      "cash_flow": 90.0,
+      "earnings": 75.0,
+      "valuation": 85.0,
+      "penalty": 0.0,
+      "expected_long_term": 88.00,
+      "expected_swing": 84.00
+    },
+    {
+      "name": "NOVA",
+      "quality": 80.0,
+      "growth": 95.0,
+      "health": 75.0,
+      "cash_flow": 70.0,
+      "earnings": 100.0,
+      "valuation": 60.0,
+      "penalty": 0.0,
+      "expected_long_term": 78.00,
+      "expected_swing": 86.50
+    },
+    {
+      "name": "ORBIT",
+      "quality": 90.0,
+      "growth": 65.0,
+      "health": 95.0,
+      "cash_flow": 95.0,
+      "earnings": 40.0,
+      "valuation": 95.0,
+      "penalty": 0.0,
+      "expected_long_term": 83.75,
+      "expected_swing": 69.00
+    },
+    {
+      "name": "ZEN",
+      "quality": 40.0,
+      "growth": 95.0,
+      "health": 30.0,
+      "cash_flow": 20.0,
+      "earnings": 90.0,
+      "valuation": 80.0,
+      "penalty": 15.0,
+      "expected_long_term": 41.75,
+      "expected_swing": 54.50
+    }
+  ],
+  "dcf_fixture": {
+    "initial_fcff_per_share": 5.0,
+    "forecast_years": 5,
+    "debt": 0.0,
+    "excess_cash": 0.0,
+    "diluted_shares": 1.0,
+    "scenarios": {
+      "bear": {
+        "growth_rate": 0.03,
+        "wacc": 0.11,
+        "terminal_growth": 0.02,
+        "expected_fair_value": 59.07
+      },
+      "base": {
+        "growth_rate": 0.08,
+        "wacc": 0.10,
+        "terminal_growth": 0.025,
+        "expected_fair_value": 86.01
+      },
+      "bull": {
+        "growth_rate": 0.11,
+        "wacc": 0.09,
+        "terminal_growth": 0.03,
+        "expected_fair_value": 120.41
+      }
+    }
+  }
+}

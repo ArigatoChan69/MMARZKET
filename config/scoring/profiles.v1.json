@@ -1,0 +1,107 @@
+{
+  "version": "1.0.0",
+  "status": "initial_research_hypothesis",
+  "disclaimer": "Weights and thresholds are initial transparent research hypotheses and are not claimed to be statistically optimized parameters.",
+  "profiles": {
+    "long_term": {
+      "horizon": "1-5 years",
+      "weights": {
+        "business_quality": 0.25,
+        "growth": 0.15,
+        "financial_health": 0.15,
+        "cash_flow_quality": 0.15,
+        "earnings_momentum": 0.10,
+        "valuation": 0.20
+      }
+    },
+    "swing": {
+      "horizon": "2-12 weeks",
+      "weights": {
+        "business_quality": 0.15,
+        "growth": 0.20,
+        "financial_health": 0.10,
+        "cash_flow_quality": 0.10,
+        "earnings_momentum": 0.35,
+        "valuation": 0.10
+      }
+    }
+  },
+  "component_weights": {
+    "business_quality": {
+      "roic": 0.25,
+      "roic_minus_wacc": 0.15,
+      "gross_profit_to_assets": 0.15,
+      "operating_margin": 0.10,
+      "margin_stability": 0.10,
+      "economic_moat": 0.15,
+      "management_quality": 0.10
+    },
+    "growth": {
+      "revenue_growth_yoy": 0.15,
+      "revenue_cagr_3y": 0.15,
+      "eps_growth_yoy": 0.15,
+      "eps_cagr_3y": 0.15,
+      "fcf_growth": 0.15,
+      "operating_income_growth": 0.10,
+      "revenue_acceleration": 0.10,
+      "growth_consistency": 0.05
+    },
+    "financial_health": {
+      "piotroski_f_score": 0.25,
+      "net_debt_to_ebitda": 0.20,
+      "interest_coverage": 0.15,
+      "current_ratio": 0.10,
+      "debt_to_equity": 0.10,
+      "share_dilution": 0.10,
+      "liquidity_and_reserves": 0.10
+    },
+    "cash_flow_quality": {
+      "fcf_margin": 0.25,
+      "ocf_to_net_income": 0.20,
+      "fcf_consistency": 0.20,
+      "accrual_ratio": 0.15,
+      "capital_efficiency": 0.10,
+      "sbc_ratio": 0.10
+    },
+    "earnings_momentum": {
+      "eps_revision_30d": 0.25,
+      "eps_revision_90d": 0.15,
+      "earnings_surprise": 0.15,
+      "revenue_surprise": 0.10,
+      "management_guidance": 0.20,
+      "earnings_consistency": 0.10,
+      "analyst_revision_breadth": 0.05
+    },
+    "valuation": {
+      "dcf": 0.35,
+      "historical_valuation": 0.20,
+      "industry_relative_valuation": 0.20,
+      "fcf_yield": 0.15,
+      "peg_ratio": 0.10
+    }
+  },
+  "grades": [
+    { "grade": "S", "label": "Exceptional", "min": 90.0 },
+    { "grade": "A+", "label": "Excellent", "min": 85.0 },
+    { "grade": "A", "label": "Strong", "min": 80.0 },
+    { "grade": "B+", "label": "Attractive", "min": 75.0 },
+    { "grade": "B", "label": "Worth Monitoring", "min": 70.0 },
+    { "grade": "C", "label": "Neutral", "min": 60.0 },
+    { "grade": "D", "label": "Weak", "min": 50.0 },
+    { "grade": "F", "label": "High Concern", "min": 0.0 }
+  ],
+  "risk_penalties": {
+    "max_ordinary_penalty": 40.0
+  },
+  "data_confidence": {
+    "min_weighted_coverage": 0.80,
+    "min_watchlist_confidence": 75.0,
+    "weights": {
+      "completeness": 0.35,
+      "source_reliability": 0.25,
+      "freshness": 0.20,
+      "cross_source_consistency": 0.15,
+      "historical_coverage": 0.05
+    }
+  }
+}

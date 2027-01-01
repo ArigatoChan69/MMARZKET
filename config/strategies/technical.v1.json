@@ -1,0 +1,69 @@
+{
+  "version": "1.0.0",
+  "non_repainting": true,
+  "independent_from_fundamentals": true,
+  "strategies": [
+    {
+      "id": "minervini_trend_template",
+      "name": "Minervini Trend Template",
+      "status": "rule_based_reproducible",
+      "rules": [
+        "Price > SMA 150 and Price > SMA 200",
+        "SMA 150 > SMA 200",
+        "SMA 200 trending upward for at least 20 trading days",
+        "SMA 50 > SMA 150 and SMA 50 > SMA 200",
+        "Price > SMA 50",
+        "Price >= 30% above 52-week low",
+        "Price within 25% of 52-week high",
+        "Relative Strength rating >= 70"
+      ]
+    },
+    {
+      "id": "vcp",
+      "name": "Volatility Contraction Pattern (VCP)",
+      "status": "experimental",
+      "rules": [
+        "Confirmed Stage 2 uptrend (Price > SMA 50 > SMA 150)",
+        "Progressive contraction in 20D/10D/5D price range",
+        "Dry-up in recent 10D average volume relative to 50D volume"
+      ]
+    },
+    {
+      "id": "ma_pullback",
+      "name": "Moving Average Pullback",
+      "status": "rule_based_reproducible",
+      "rules": [
+        "Primary uptrend (SMA 50 > SMA 200)",
+        "Price pulls back within 2.5% of EMA 21 or SMA 50",
+        "RSI 14 between 40 and 58 without structural breakdown"
+      ]
+    },
+    {
+      "id": "breakout_retest",
+      "name": "Breakout & Retest",
+      "status": "rule_based_reproducible",
+      "rules": [
+        "Recent close above prior 60-day resistance zone",
+        "Relative volume >= 1.25x on breakout bar or constructive low-volume retest"
+      ]
+    },
+    {
+      "id": "relative_strength_leadership",
+      "name": "Relative Strength Leadership",
+      "status": "rule_based_reproducible",
+      "rules": [
+        "6-month relative strength vs benchmark >= 80th percentile",
+        "Positive 3-month price momentum"
+      ]
+    },
+    {
+      "id": "wyckoff_accumulation",
+      "name": "Wyckoff-Inspired Accumulation Research",
+      "status": "experimental",
+      "rules": [
+        "Extended base range with rising OBV divergence",
+        "ATR contraction near established support zone"
+      ]
+    }
+  ]
+}

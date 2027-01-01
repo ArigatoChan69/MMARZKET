@@ -1,0 +1,25 @@
+{
+  "name": "mmarzket",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MMARZKET — Shariah-Compliant US Equity Research Platform",
+  "packageManager": "pnpm@12.31.0",
+  "scripts": {
+    "dev": "pnpm --filter @mmarzket/web dev",
+    "build": "pnpm --filter @mmarzket/web build",
+    "build:gh-pages": "VITE_BASE_PATH=/MMARZKET/ pnpm --filter @mmarzket/web build",
+    "preview": "pnpm --filter @mmarzket/web preview",
+    "typecheck": "pnpm --filter @mmarzket/web typecheck",
+    "lint": "pnpm --filter @mmarzket/web lint",
+    "test:rust": "cargo test --workspace",
+    "test:web": "pnpm --filter @mmarzket/web test",
+    "test:e2e": "pnpm --filter @mmarzket/web test:e2e",
+    "test": "pnpm test:rust && pnpm test:web",
+    "refresh": "node scripts/mmarzket-runner.mjs refresh",
+    "research": "node scripts/mmarzket-runner.mjs research",
+    "validate": "node scripts/mmarzket-runner.mjs validate",
+    "preview:update": "node scripts/mmarzket-runner.mjs preview-update",
+    "publish:snapshot": "node scripts/mmarzket-runner.mjs publish-snapshot",
+    "deploy": "node scripts/mmarzket-runner.mjs deploy"
+  }
+}

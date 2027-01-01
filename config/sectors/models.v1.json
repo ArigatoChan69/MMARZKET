@@ -1,0 +1,94 @@
+{
+  "version": "1.0.0",
+  "blending": {
+    "absolute_weight": 0.60,
+    "sector_percentile_weight": 0.40,
+    "min_peer_sample": 3
+  },
+  "sectors": {
+    "Software": {
+      "key_metrics": ["arr_proxy", "gross_margin", "sbc_to_revenue", "fcf_margin", "rule_of_40"],
+      "wacc_default": 0.095,
+      "terminal_growth_default": 0.030,
+      "altman_model": "non_manufacturing"
+    },
+    "Semiconductors": {
+      "key_metrics": ["inventory_days", "gross_margin", "capex_intensity", "roic", "cyclicality_flag"],
+      "wacc_default": 0.105,
+      "terminal_growth_default": 0.030,
+      "altman_model": "manufacturing"
+    },
+    "AI Infrastructure": {
+      "key_metrics": ["order_growth_proxy", "gross_margin", "roic", "capex_intensity", "customer_concentration"],
+      "wacc_default": 0.105,
+      "terminal_growth_default": 0.030,
+      "altman_model": "manufacturing"
+    },
+    "Renewable Energy": {
+      "key_metrics": ["capex_intensity", "net_debt_to_ebitda", "operating_margin", "roic", "subsidy_exposure"],
+      "wacc_default": 0.100,
+      "terminal_growth_default": 0.025,
+      "altman_model": "manufacturing"
+    },
+    "Oil & Gas": {
+      "key_metrics": ["fcf_yield", "net_debt_to_ebitda", "roic", "capex_intensity", "commodity_sensitivity"],
+      "wacc_default": 0.095,
+      "terminal_growth_default": 0.020,
+      "altman_model": "manufacturing"
+    },
+    "Manufacturing": {
+      "key_metrics": ["asset_turnover", "operating_margin", "roic", "working_capital_days", "fcf_margin"],
+      "wacc_default": 0.090,
+      "terminal_growth_default": 0.025,
+      "altman_model": "manufacturing"
+    },
+    "Retail": {
+      "key_metrics": ["inventory_turnover", "operating_margin", "roic", "fcf_margin", "gross_margin"],
+      "wacc_default": 0.085,
+      "terminal_growth_default": 0.025,
+      "altman_model": "non_manufacturing"
+    },
+    "Healthcare": {
+      "key_metrics": ["gross_margin", "rd_intensity", "operating_margin", "roic", "patent_exposure"],
+      "wacc_default": 0.085,
+      "terminal_growth_default": 0.025,
+      "altman_model": "non_manufacturing"
+    },
+    "Biotechnology": {
+      "key_metrics": ["cash_runway_quarters", "rd_intensity", "fcf_margin", "operating_margin", "clinical_risk"],
+      "wacc_default": 0.110,
+      "terminal_growth_default": 0.025,
+      "altman_model": "non_manufacturing"
+    },
+    "REITs": {
+      "key_metrics": ["ffo_proxy_margin", "net_debt_to_ebitda", "interest_coverage", "dividend_coverage"],
+      "wacc_default": 0.085,
+      "terminal_growth_default": 0.020,
+      "altman_model": "non_manufacturing"
+    },
+    "Utilities": {
+      "key_metrics": ["regulated_roe", "net_debt_to_ebitda", "interest_coverage", "capex_intensity"],
+      "wacc_default": 0.075,
+      "terminal_growth_default": 0.020,
+      "altman_model": "non_manufacturing"
+    },
+    "Consumer Staples": {
+      "key_metrics": ["gross_margin", "margin_stability", "roic", "fcf_margin", "dividend_coverage"],
+      "wacc_default": 0.080,
+      "terminal_growth_default": 0.022,
+      "altman_model": "non_manufacturing"
+    },
+    "Financials (Non-Shariah Reference)": {
+      "key_metrics": ["roe", "net_margin", "shariah_exclusion_reason"],
+      "wacc_default": 0.100,
+      "terminal_growth_default": 0.020,
+      "altman_model": "non_manufacturing"
+    },
+    "Consumer Discretionary (Non-Shariah Reference)": {
+      "key_metrics": ["operating_margin", "net_debt_to_ebitda", "shariah_exclusion_reason"],
+      "wacc_default": 0.100,
+      "terminal_growth_default": 0.020,
+      "altman_model": "non_manufacturing"
+    }
+  }
+}
