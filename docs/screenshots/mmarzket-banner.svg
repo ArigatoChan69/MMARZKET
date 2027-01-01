@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" fill="none">
+  <rect width="1200" height="280" fill="#F6F7F5"/>
+  <rect x="0" y="0" width="1200" height="4" fill="#126B50"/>
+  <line x1="64" y1="224" x2="1136" y2="224" stroke="#E2E6E3" stroke-width="1"/>
+  <!-- Minimalist geometric M mark -->
+  <rect x="64" y="64" width="76" height="76" rx="12" fill="#126B50"/>
+  <path d="M81 122V82H89L102 100.5L115 82H123V122H115.5V94.5L103.8 111H100.2L88.5 94.5V122H81Z" fill="#F6F7F5"/>
+  <rect x="81" y="127" width="42" height="3.2" rx="1.6" fill="#52C89A"/>
+  <!-- Spaced Swiss Wordmark -->
+  <text x="168" y="102" font-family="Geist Sans, Inter, -apple-system, sans-serif" font-size="38" font-weight="600" letter-spacing="10" fill="#141816">MMARZKET</text>
+  <text x="168" y="134" font-family="Geist Sans, Inter, -apple-system, sans-serif" font-size="16" font-weight="400" fill="#66716B">Shariah-Compliant US Equity Research Platform · Rust Financial Engine · SEC EDGAR 10-K XBRL</text>
+  <!-- Editorial tagline & analytical grid motif -->
+  <text x="64" y="196" font-family="Geist Mono, monospace" font-size="13" fill="#126B50">RESEARCH WITH EVIDENCE. INVEST WITH DISCIPLINE.</text>
+  <text x="64" y="252" font-family="Geist Mono, monospace" font-size="11.5" fill="#66716B">LONG-ONLY · RESEARCH-ONLY · S&amp;P SHARIAH &amp; AAOIFI SCREENING · FCFF DCF · PIOTROSKI F-SCORE · MYR RISK SIZING</text>
+  <!-- Right subtle analytical geometry (restrained bar profile, no generic arrows) -->
+  <g opacity="0.9">
+    <rect x="932" y="138" width="22" height="62" rx="2" fill="#E2E6E3"/>
+    <rect x="964" y="114" width="22" height="86" rx="2" fill="#CDD4CF"/>
+    <rect x="996" y="124" width="22" height="76" rx="2" fill="#CDD4CF"/>
+    <rect x="1028" y="92" width="22" height="108" rx="2" fill="#126B50" opacity="0.45"/>
+    <rect x="1060" y="76" width="22" height="124" rx="2" fill="#126B50" opacity="0.72"/>
+    <rect x="1092" y="60" width="22" height="140" rx="2" fill="#126B50"/>
+  </g>
+</svg>

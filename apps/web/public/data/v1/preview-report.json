@@ -1,0 +1,87 @@
+{
+  "preview_generated_at": "2027-01-01T13:29:40.348040346+00:00",
+  "snapshot_id": "snap-2027-01-01-3b9d3ad2",
+  "updated_companies_count": 33,
+  "new_companies": [],
+  "removed_companies": [],
+  "changed_shariah_status": [
+    "ISRG: Unknown -> Compliant",
+    "VRTX: Unknown -> Compliant",
+    "ANET: Unknown -> Compliant",
+    "KO: Unknown -> Compliant",
+    "NOW: Unknown -> Compliant",
+    "SMCI: Unknown -> Compliant"
+  ],
+  "changed_scores": [
+    "FSLR: LT 69.24 -> 79.69 (+10.45)",
+    "LLY: LT 73.00 -> 79.25 (+6.25)",
+    "ISRG: LT 67.11 -> 76.37 (+9.26)",
+    "VRTX: LT 63.07 -> 75.26 (+12.19)",
+    "ANET: LT 68.85 -> 74.60 (+5.75)",
+    "ADBE: LT 73.09 -> 74.14 (+1.05)",
+    "KO: LT 54.54 -> 70.75 (+16.21)",
+    "MSFT: LT 61.62 -> 69.62 (+8.00)",
+    "AAPL: LT 66.86 -> 69.46 (+2.60)",
+    "PM: LT 60.41 -> 67.41 (+7.00)",
+    "COST: LT 60.34 -> 65.89 (+5.55)",
+    "ORCL: LT 57.30 -> 64.99 (+7.69)",
+    "AMGN: LT 57.99 -> 64.09 (+6.10)",
+    "CVX: LT 60.42 -> 61.85 (+1.43)",
+    "MGM: LT 64.09 -> 60.79 (-3.30)",
+    "NOW: LT 65.98 -> 60.69 (-5.29)",
+    "NVDA: LT 55.78 -> 60.45 (+4.67)",
+    "HON: LT 53.04 -> 59.79 (+6.75)",
+    "DE: LT 54.38 -> 59.09 (+4.71)",
+    "REGN: LT 56.22 -> 58.47 (+2.25)",
+    "AVGO: LT 52.94 -> 56.84 (+3.90)",
+    "AMD: LT 54.58 -> 55.58 (+1.00)",
+    "WMT: LT 46.95 -> 54.50 (+7.55)",
+    "CAT: LT 51.16 -> 54.31 (+3.15)",
+    "HD: LT 48.47 -> 53.87 (+5.40)",
+    "JPM: LT 48.75 -> 53.41 (+4.66)",
+    "JNJ: LT 43.26 -> 48.39 (+5.13)",
+    "CRM: LT 47.46 -> 45.96 (-1.50)",
+    "PG: LT 35.88 -> 41.58 (+5.70)",
+    "NEE: LT 35.48 -> 39.23 (+3.75)",
+    "SMCI: LT 27.14 -> 33.21 (+6.07)"
+  ],
+  "changed_fair_values": [],
+  "new_risk_warnings": [
+    "NVDA: Geopolitical Exposure (-5 pts)",
+    "AVGO: Geopolitical Exposure (-5 pts)",
+    "AMD: Geopolitical Exposure (-5 pts)",
+    "COP: Significant Dilution (-6 pts)",
+    "PG: Liquidity Deterioration (-10 pts)",
+    "NEE: Liquidity Deterioration (-10 pts)",
+    "SMCI: Significant Dilution (-10 pts)",
+    "SMCI: Geopolitical Exposure (-5 pts)",
+    "SMCI: Governance & Filing Controls (-10 pts)"
+  ],
+  "missing_information": [
+    "JPM: Shariah missing evidence (Cash & interest-bearing short-term investments missing from SEC 10-K XBRL)",
+    "PG: Shariah missing evidence (Cash & interest-bearing short-term investments missing from SEC 10-K XBRL)"
+  ],
+  "restricted_fields_excluded": [
+    "Moomoo real-time/delayed quote snapshots (stored in private SQLite only)",
+    "Moomoo historical K-line OHLCV bars (stored in private SQLite only)",
+    "Moomoo analyst estimates & Morningstar consensus ratings (private only)",
+    "Moomoo third-party security news articles (copyrighted — never exported)",
+    "Brokerage account IDs, balances, positions, orders (prohibited & never queried)"
+  ],
+  "source_timestamps": {
+    "Moomoo CLI (Local Private)": "2027-01-01T13:29:27.304681155+00:00",
+    "SEC EDGAR XBRL": "2027-01-01T13:29:40.224219668+00:00",
+    "market_overview_as_of": "2026-12-31",
+    "snapshot_generated_at": "2027-01-01T13:29:40.224219668+00:00"
+  },
+  "potential_publication_issues": [],
+  "validation": {
+    "passed": true,
+    "checked_at": "2027-01-01T13:29:40.348060476+00:00",
+    "total_securities": 33,
+    "error_count": 0,
+    "warning_count": 0,
+    "secret_scan_passed": true,
+    "issues": []
+  }
+}

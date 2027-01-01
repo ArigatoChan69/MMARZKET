@@ -1,0 +1,46 @@
+name: CI — Rust Engine & Web Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  rust-engine:
+    name: Rust Financial Engine Tests & Snapshot Validation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Run Rust workspace unit tests
+        run: cargo test --workspace
+      - name: Run deterministic scoring & DCF fixtures
+        run: cargo run --bin mmarzket -- run-fixtures
+      - name: Validate published public snapshot & secret scan
+        run: cargo run --bin mmarzket -- validate
+
+  web-app:
+    name: Web Typecheck, Lint, Unit Tests & Production Build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+      - name: TypeScript strict typecheck
+        run: pnpm typecheck
+      - name: ESLint
+        run: pnpm lint
+      - name: Vitest unit tests
+        run: pnpm test:web
+      - name: Production GitHub Pages build
+        run: pnpm build:gh-pages
