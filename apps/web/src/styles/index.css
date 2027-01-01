@@ -1,0 +1,109 @@
+@import "tailwindcss";
+@import "@fontsource/geist-sans/400.css";
+@import "@fontsource/geist-sans/500.css";
+@import "@fontsource/geist-sans/600.css";
+@import "@fontsource/geist-sans/700.css";
+@import "@fontsource/geist-mono/400.css";
+@import "@fontsource/geist-mono/500.css";
+@import "@fontsource/geist-mono/600.css";
+
+:root {
+  --bg: #F6F7F5;
+  --surface: #FFFFFF;
+  --surface-subtle: #F0F2EF;
+  --ink: #141816;
+  --ink-secondary: #66716B;
+  --border: #E2E6E3;
+  --border-strong: #CDD4CF;
+  --accent: #126B50;
+  --accent-soft: #E8F3EE;
+  --pos: #087A55;
+  --pos-soft: #E6F4EE;
+  --neg: #B83D42;
+  --neg-soft: #FBECEC;
+  --warn: #A16A12;
+  --warn-soft: #FBF4E4;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #0D1110;
+  --surface: #141918;
+  --surface-subtle: #1B2220;
+  --ink: #EDF2EF;
+  --ink-secondary: #97A59E;
+  --border: #28312D;
+  --border-strong: #37433E;
+  --accent: #52C89A;
+  --accent-soft: #142B23;
+  --pos: #47D19A;
+  --pos-soft: #132A22;
+  --neg: #E86A70;
+  --neg-soft: #2E181A;
+  --warn: #E2A93B;
+  --warn-soft: #2C2314;
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    font-family: 'Geist Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--bg);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    margin: 0;
+  }
+
+  code, pre, .font-mono, .num {
+    font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Restrained editorial hairline panels */
+.panel {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.panel-subtle {
+  background-color: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+/* Crisp custom scrollbars for wide financial tables */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ink-secondary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
