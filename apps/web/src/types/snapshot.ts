@@ -4,8 +4,6 @@ export const RedistributionStatusSchema = z.enum([
   'PUBLIC_DOMAIN_SEC_EDGAR',
   'DERIVED_PUBLIC_RESEARCH',
   'SYNTHETIC_DEMO_MARKET_PRICE',
-  'PRIVATE_ONLY_RESTRICTED',
-  'UNKNOWN_RIGHTS',
 ]);
 
 export const ShariahStatusSchema = z.enum([
