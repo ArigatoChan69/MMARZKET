@@ -1,0 +1,15 @@
+[package]
+name = "data_validation"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+regex.workspace = true
+thiserror.workspace = true
+market_data = { path = "../market_data" }
+shariah_engine = { path = "../shariah_engine" }
+fundamental_engine = { path = "../fundamental_engine" }
+valuation_engine = { path = "../valuation_engine" }
+risk_engine = { path = "../risk_engine" }

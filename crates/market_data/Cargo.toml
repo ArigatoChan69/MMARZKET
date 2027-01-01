@@ -1,0 +1,16 @@
+[package]
+name = "market_data"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+thiserror.workspace = true
+anyhow.workspace = true
+tokio.workspace = true
+reqwest.workspace = true
+rusqlite.workspace = true
+tracing.workspace = true
+dirs.workspace = true
